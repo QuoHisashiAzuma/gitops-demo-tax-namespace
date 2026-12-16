@@ -1,0 +1,12 @@
+# この namespace で使えるリソースの上限（PJ が決めて PR で出す）
+apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: gitops-demo-tax-quota
+  namespace: gitops-demo-tax
+spec:
+  hard:
+    pods: "10"
+    requests.cpu: "1"
+    requests.memory: 512Mi
+    limits.memory: 1Gi
